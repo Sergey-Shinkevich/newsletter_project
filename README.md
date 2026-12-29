@@ -39,27 +39,26 @@ cd newsletter_project
 ### 2. Установка зависимостей через Poetry
 Poetry автоматически создаст виртуальное окружение и установит все необходимые библиотеки:
 
-```Bash
+```bash
 poetry install
 ```
 ### 3. Активация виртуального окружения
-```Bash
+```bash
 poetry shell
 ```
 ### 4. Настройка переменных окружения
-Создайте файл .env в корне проекта (рядом с pyproject.toml и manage.py) и 
+Создайте файл `.env` в корне проекта (рядом с `pyproject.toml` и `manage.py`) и 
 заполните его по шаблону env_template
 
 ### 5. Запуск Redis
 Убедитесь, что сервер Redis запущен и доступен локально на порту 6379.
 
 ### 6. Применение миграций базы данных
-```Bash
-python manage.py makemigrations
+```bash
 python manage.py migrate
 ```
 ### 7. Запуск сервера разработки
-```Bash
+```bash
 python manage.py runserver
 ```
 После запуска приложение будет доступно по адресу: http://127.0.0.1:8000/
